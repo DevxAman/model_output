@@ -1,0 +1,14 @@
+=== DATASET STATISTICS ===
+
+Raw samples loaded:        238178
+After balancing:           28484
+Train: 22787 | Val: 2848 | Test: 2849
+
+Exact duplicates removed:  173
+Shortcut keyword presence: 43.1% of depression samples
+WARNING: Potential lexical bias detected.
+
+Final class distribution:
+label
+burnout       14276
+depression    14208

@@ -1,0 +1,32 @@
+=== SOURCE DISTRIBUTION ===
+
+BEFORE balancing:
+label              burnout  depression
+source                                
+Reddit_Depression     3596        3693
+Suicide_Detection   115230      115659
+
+AFTER balancing:
+label              burnout  depression
+source                                
+Reddit_Depression     3596        3693
+Suicide_Detection    10680       10515
+
+--- Train ---
+label              burnout  depression
+source                                
+Reddit_Depression     2877        2954
+Suicide_Detection     8544        8412
+
+--- Val ---
+label              burnout  depression
+source                                
+Reddit_Depression      359         370
+Suicide_Detection     1068        1051
+
+--- Test ---
+label              burnout  depression
+source                                
+Reddit_Depression      360         369
+Suicide_Detection     1068        1052
+

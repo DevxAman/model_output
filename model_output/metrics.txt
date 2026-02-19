@@ -1,0 +1,54 @@
+
+=============================================================
+  Uncertainty-Aware Burnout vs Depression Detection — v2
+=============================================================
+
+DATASET
+  Raw samples             : 238178
+  After source cap        : 28484
+  Train / Val / Test      : 22787 / 2848 / 2849
+  Exact dupes removed     : 173
+  Shortcut keyword pct    : 43.1%
+
+MODEL CONFIG
+  Base model              : roberta-base
+  Max length              : 128
+  Batch size              : 32
+  Learning rate           : 2e-05
+  Epochs trained          : 5
+  Best val Macro-F1       : 0.9803
+
+PERFORMANCE COMPARISON
+  Model                        Accuracy   Macro-F1
+  ------------------------------------------------
+  TF-IDF + LogReg                0.9147     0.9147
+  RoBERTa (Softmax)              0.9803     0.9803
+  RoBERTa (MC Dropout)           0.9782     0.9782
+  RoBERTa (Temp Scaled)          0.9803     0.9803
+
+UNCERTAINTY (MC Dropout — 15 passes)
+  Threshold (variance)    : 0.05
+  Uncertain samples       : 3.30%
+  Error rate uncertain    : 0.3511
+  Error rate confident    : 0.0105
+  Avg conf (correct)      : 0.9982
+  Avg conf (incorrect)    : 0.9535
+
+CALIBRATION
+  Temperature T           : 1.7879
+  ECE before              : 0.0178
+  ECE after               : 0.0092
+  ECE improvement         : +0.0086
+
+OUTPUTS
+  ./model_output/best_model/
+  ./model_output/dataset_statistics.txt
+  ./model_output/source_distribution.txt
+  ./model_output/training_curves.png
+  ./model_output/confusion_matrix.png
+  ./model_output/confidence_histogram.png
+  ./model_output/entropy_distribution.png
+  ./model_output/reliability_diagram.png
+  ./model_output/uncertainty_samples.csv
+  ./model_output/metrics.txt
+=============================================================
